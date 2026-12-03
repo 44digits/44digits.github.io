@@ -7,7 +7,7 @@
                         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
  <url>
   <loc>http://44digits.com/</loc>
-  <lastmod>2025-04-21T02:33:00Z</lastmod>
+  <lastmod>2026-12-03T23:10:00Z</lastmod>
  </url>
  <url>
   <loc>http://44digits.com/2023/</loc>
@@ -22,12 +22,16 @@
   <lastmod>2025-04-21T02:33:00Z</lastmod>
  </url>
  <url>
+  <loc>http://44digits.com/2026/</loc>
+  <lastmod>2026-12-03T23:10:00Z</lastmod>
+ </url>
+ <url>
   <loc>http://44digits.com/archive.html</loc>
-  <lastmod>2026-12-03T22:51:00Z</lastmod>
+  <lastmod>2026-12-03T23:10:00Z</lastmod>
  </url>
  <url>
   <loc>http://44digits.com/categories/</loc>
-  <lastmod>2025-04-21T04:46:00Z</lastmod>
+  <lastmod>2026-12-03T23:10:00Z</lastmod>
  </url>
  <url>
   <loc>http://44digits.com/categories/azure/</loc>
@@ -36,6 +40,10 @@
  <url>
   <loc>http://44digits.com/categories/bash/</loc>
   <lastmod>2023-09-18T20:59:00Z</lastmod>
+ </url>
+ <url>
+  <loc>http://44digits.com/categories/browser-extension/</loc>
+  <lastmod>2026-12-03T23:10:00Z</lastmod>
  </url>
  <url>
   <loc>http://44digits.com/categories/cat_azure/</loc>
@@ -54,8 +62,20 @@
   <lastmod>2023-09-18T19:28:00Z</lastmod>
  </url>
  <url>
+  <loc>http://44digits.com/categories/cat_tools/</loc>
+  <lastmod>2026-12-03T23:10:00Z</lastmod>
+ </url>
+ <url>
+  <loc>http://44digits.com/categories/chromium/</loc>
+  <lastmod>2026-12-03T23:10:00Z</lastmod>
+ </url>
+ <url>
   <loc>http://44digits.com/categories/docker/</loc>
   <lastmod>2023-12-05T00:32:00Z</lastmod>
+ </url>
+ <url>
+  <loc>http://44digits.com/categories/firefox/</loc>
+  <lastmod>2026-12-03T23:10:00Z</lastmod>
  </url>
  <url>
   <loc>http://44digits.com/categories/foobar/</loc>
@@ -86,6 +106,10 @@
   <lastmod>2025-04-21T02:33:00Z</lastmod>
  </url>
  <url>
+  <loc>http://44digits.com/categories/javascript/</loc>
+  <lastmod>2026-12-03T23:10:00Z</lastmod>
+ </url>
+ <url>
   <loc>http://44digits.com/categories/llm/</loc>
   <lastmod>2025-04-21T02:33:00Z</lastmod>
  </url>
@@ -106,8 +130,16 @@
   <lastmod>2023-09-18T20:59:00Z</lastmod>
  </url>
  <url>
+  <loc>http://44digits.com/categories/snap/</loc>
+  <lastmod>2026-12-03T23:10:00Z</lastmod>
+ </url>
+ <url>
   <loc>http://44digits.com/categories/terraform/</loc>
   <lastmod>2023-09-18T20:59:00Z</lastmod>
+ </url>
+ <url>
+  <loc>http://44digits.com/categories/ubuntu/</loc>
+  <lastmod>2026-12-03T23:10:00Z</lastmod>
  </url>
  <url>
   <loc>http://44digits.com/galleries/</loc>
@@ -120,6 +152,10 @@
  <url>
   <loc>http://44digits.com/pages/about/</loc>
   <lastmod>2023-09-18T19:28:00Z</lastmod>
+ </url>
+ <url>
+  <loc>http://44digits.com/posts/chromium-to-firefox-extension/</loc>
+  <lastmod>2026-12-03T23:10:00Z</lastmod>
  </url>
  <url>
   <loc>http://44digits.com/posts/coding-environment-for-the-google-foobar-challenge/</loc>

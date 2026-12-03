@@ -14,6 +14,10 @@
   <lastmod>2026-12-03T22:30:00Z</lastmod>
  </sitemap>
  <sitemap>
+  <loc>http://44digits.com/categories/browser-extension.xml</loc>
+  <lastmod>2026-12-03T23:10:00Z</lastmod>
+ </sitemap>
+ <sitemap>
   <loc>http://44digits.com/categories/cat_azure.xml</loc>
   <lastmod>2026-12-03T22:30:00Z</lastmod>
  </sitemap>
@@ -30,8 +34,20 @@
   <lastmod>2026-12-03T22:30:00Z</lastmod>
  </sitemap>
  <sitemap>
+  <loc>http://44digits.com/categories/cat_tools.xml</loc>
+  <lastmod>2026-12-03T23:10:00Z</lastmod>
+ </sitemap>
+ <sitemap>
+  <loc>http://44digits.com/categories/chromium.xml</loc>
+  <lastmod>2026-12-03T23:10:00Z</lastmod>
+ </sitemap>
+ <sitemap>
   <loc>http://44digits.com/categories/docker.xml</loc>
   <lastmod>2025-04-21T02:06:00Z</lastmod>
+ </sitemap>
+ <sitemap>
+  <loc>http://44digits.com/categories/firefox.xml</loc>
+  <lastmod>2026-12-03T23:10:00Z</lastmod>
  </sitemap>
  <sitemap>
   <loc>http://44digits.com/categories/foobar.xml</loc>
@@ -62,6 +78,10 @@
   <lastmod>2025-04-21T04:57:00Z</lastmod>
  </sitemap>
  <sitemap>
+  <loc>http://44digits.com/categories/javascript.xml</loc>
+  <lastmod>2026-12-03T23:10:00Z</lastmod>
+ </sitemap>
+ <sitemap>
   <loc>http://44digits.com/categories/llm.xml</loc>
   <lastmod>2025-04-21T04:45:00Z</lastmod>
  </sitemap>
@@ -71,7 +91,7 @@
  </sitemap>
  <sitemap>
   <loc>http://44digits.com/categories/python.xml</loc>
-  <lastmod>2025-04-21T04:57:00Z</lastmod>
+  <lastmod>2026-12-03T23:10:00Z</lastmod>
  </sitemap>
  <sitemap>
   <loc>http://44digits.com/categories/qgis.xml</loc>
@@ -82,8 +102,16 @@
   <lastmod>2026-12-03T22:30:00Z</lastmod>
  </sitemap>
  <sitemap>
+  <loc>http://44digits.com/categories/snap.xml</loc>
+  <lastmod>2026-12-03T23:10:00Z</lastmod>
+ </sitemap>
+ <sitemap>
   <loc>http://44digits.com/categories/terraform.xml</loc>
   <lastmod>2026-12-03T22:30:00Z</lastmod>
+ </sitemap>
+ <sitemap>
+  <loc>http://44digits.com/categories/ubuntu.xml</loc>
+  <lastmod>2026-12-03T23:10:00Z</lastmod>
  </sitemap>
  <sitemap>
   <loc>http://44digits.com/galleries/rss.xml</loc>
@@ -91,10 +119,10 @@
  </sitemap>
  <sitemap>
   <loc>http://44digits.com/rss.xml</loc>
-  <lastmod>2026-12-03T22:30:00Z</lastmod>
+  <lastmod>2026-12-03T23:10:00Z</lastmod>
  </sitemap>
  <sitemap>
   <loc>http://44digits.com/sitemap.xml</loc>
-  <lastmod>2026-12-03T22:51:00Z</lastmod>
+  <lastmod>2026-12-03T23:10:00Z</lastmod>
  </sitemap>
 </sitemapindex>
