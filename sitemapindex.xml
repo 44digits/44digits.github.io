@@ -7,19 +7,19 @@
                         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
  <sitemap>
   <loc>http://44digits.com/categories/azure.xml</loc>
-  <lastmod>2025-04-21T02:06:00Z</lastmod>
+  <lastmod>2026-12-03T22:30:00Z</lastmod>
  </sitemap>
  <sitemap>
   <loc>http://44digits.com/categories/bash.xml</loc>
-  <lastmod>2023-09-18T20:59:00Z</lastmod>
+  <lastmod>2026-12-03T22:30:00Z</lastmod>
  </sitemap>
  <sitemap>
   <loc>http://44digits.com/categories/cat_azure.xml</loc>
-  <lastmod>2025-04-21T02:06:00Z</lastmod>
+  <lastmod>2026-12-03T22:30:00Z</lastmod>
  </sitemap>
  <sitemap>
   <loc>http://44digits.com/categories/cat_generative-ai.xml</loc>
-  <lastmod>2025-04-21T04:46:00Z</lastmod>
+  <lastmod>2025-04-21T04:57:00Z</lastmod>
  </sitemap>
  <sitemap>
   <loc>http://44digits.com/categories/cat_python.xml</loc>
@@ -27,7 +27,7 @@
  </sitemap>
  <sitemap>
   <loc>http://44digits.com/categories/cat_qubes.xml</loc>
-  <lastmod>2023-09-18T20:59:00Z</lastmod>
+  <lastmod>2026-12-03T22:30:00Z</lastmod>
  </sitemap>
  <sitemap>
   <loc>http://44digits.com/categories/docker.xml</loc>
@@ -39,15 +39,15 @@
  </sitemap>
  <sitemap>
   <loc>http://44digits.com/categories/genai.xml</loc>
-  <lastmod>2025-04-21T04:46:00Z</lastmod>
+  <lastmod>2025-04-21T04:57:00Z</lastmod>
  </sitemap>
  <sitemap>
   <loc>http://44digits.com/categories/geocoding.xml</loc>
-  <lastmod>2025-04-21T04:46:00Z</lastmod>
+  <lastmod>2025-04-21T04:57:00Z</lastmod>
  </sitemap>
  <sitemap>
   <loc>http://44digits.com/categories/geoserver.xml</loc>
-  <lastmod>2023-09-18T20:59:00Z</lastmod>
+  <lastmod>2026-12-03T22:30:00Z</lastmod>
  </sitemap>
  <sitemap>
   <loc>http://44digits.com/categories/gis-qgis-geoserver-qubes-bash-postgis.xml</loc>
@@ -55,11 +55,11 @@
  </sitemap>
  <sitemap>
   <loc>http://44digits.com/categories/gis.xml</loc>
-  <lastmod>2023-09-18T20:59:00Z</lastmod>
+  <lastmod>2026-12-03T22:30:00Z</lastmod>
  </sitemap>
  <sitemap>
   <loc>http://44digits.com/categories/google-genai.xml</loc>
-  <lastmod>2025-04-21T04:46:00Z</lastmod>
+  <lastmod>2025-04-21T04:57:00Z</lastmod>
  </sitemap>
  <sitemap>
   <loc>http://44digits.com/categories/llm.xml</loc>
@@ -67,34 +67,34 @@
  </sitemap>
  <sitemap>
   <loc>http://44digits.com/categories/postgis.xml</loc>
-  <lastmod>2023-09-18T20:59:00Z</lastmod>
+  <lastmod>2026-12-03T22:30:00Z</lastmod>
  </sitemap>
  <sitemap>
   <loc>http://44digits.com/categories/python.xml</loc>
-  <lastmod>2025-04-21T04:46:00Z</lastmod>
+  <lastmod>2025-04-21T04:57:00Z</lastmod>
  </sitemap>
  <sitemap>
   <loc>http://44digits.com/categories/qgis.xml</loc>
-  <lastmod>2023-09-18T20:59:00Z</lastmod>
+  <lastmod>2026-12-03T22:30:00Z</lastmod>
  </sitemap>
  <sitemap>
   <loc>http://44digits.com/categories/qubes.xml</loc>
-  <lastmod>2023-09-18T20:59:00Z</lastmod>
+  <lastmod>2026-12-03T22:30:00Z</lastmod>
  </sitemap>
  <sitemap>
   <loc>http://44digits.com/categories/terraform.xml</loc>
-  <lastmod>2025-04-21T02:06:00Z</lastmod>
+  <lastmod>2026-12-03T22:30:00Z</lastmod>
  </sitemap>
  <sitemap>
   <loc>http://44digits.com/galleries/rss.xml</loc>
-  <lastmod>2025-04-21T02:06:00Z</lastmod>
+  <lastmod>2026-12-03T22:30:00Z</lastmod>
  </sitemap>
  <sitemap>
   <loc>http://44digits.com/rss.xml</loc>
-  <lastmod>2025-04-21T04:46:00Z</lastmod>
+  <lastmod>2026-12-03T22:30:00Z</lastmod>
  </sitemap>
  <sitemap>
   <loc>http://44digits.com/sitemap.xml</loc>
-  <lastmod>2025-04-21T04:46:00Z</lastmod>
+  <lastmod>2026-12-03T22:30:00Z</lastmod>
  </sitemap>
 </sitemapindex>
